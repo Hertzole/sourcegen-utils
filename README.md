@@ -1,5 +1,9 @@
 # SourceGen Utils
 
+[![Tests](https://github.com/Hertzole/sourcegen-utils/actions/workflows/test.yml/badge.svg?event=push)](https://github.com/Hertzole/sourcegen-utils/actions/workflows/test.yml) ![NuGet Version](https://img.shields.io/nuget/v/Hertzole.SourceGenUtils?logo=nuget)
+
+
+
 C# incremental source generator that emits common utility types directly into your assembly. Zero runtime dependencies,
 zero unused code - only what you call gets generated.
 
